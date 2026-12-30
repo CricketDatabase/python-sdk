@@ -47,7 +47,7 @@ Not every match is held to the same depth. `coverage` on each match says whether
 ## Install
 
 ```bash
-pip install git+https://github.com/CricketDatabase/python-sdk
+pip install cricketdatabase
 ```
 
 Python 3.9 or newer. The only dependency is [httpx](https://www.python-httpx.org).
